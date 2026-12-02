@@ -1,0 +1,15 @@
+[features]
+mentions_v2 = false
+
+[tui]
+status_line_use_colors = true
+status_line = [
+	"current-dir",
+	"thread-name",
+	"provider",
+	"model-with-reasoning",
+	"git-branch",
+	"pull-request-number",
+	"context-remaining",
+	"estimated-thread-cost",
+]
