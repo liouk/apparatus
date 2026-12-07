@@ -5,8 +5,12 @@ fullscreen=true
 copy-on-select = clipboard
 bell-features = no-system,no-audio,no-attention
 scrollback-limit = 10000000
-keybind = ctrl+shift+g=write_scrollback_file:open
 quit-after-last-window-closed=true
+
+# key bindings
+keybind = ctrl+shift+g=write_scrollback_file:open
+keybind = super+h=goto_split:next
+keybind = super+l=goto_split:right
 
 cursor-style = underline
 cursor-style-blink = false
